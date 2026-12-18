@@ -1,0 +1,10 @@
+{
+  "name": "xingjian-local",
+  "interface": { "displayName": "星笺本地插件" },
+  "plugins": [{
+    "name": "xingjian",
+    "source": { "source": "local", "path": "./plugins/xingjian" },
+    "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+    "category": "Productivity"
+  }]
+}

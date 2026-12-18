@@ -1,0 +1,21 @@
+{
+  "name": "xingjian",
+  "version": "1.0.0",
+  "description": "为 Codex 保存和检索本地项目记忆，提供离线星图、时间线和版本回退。",
+  "author": { "name": "Xingjian" },
+  "keywords": ["记忆", "项目交接", "星图", "local memory"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "星笺 · 项目记忆",
+    "shortDescription": "跨会话找回进度、保存决定，在星图中浏览本地记忆",
+    "longDescription": "从本地资料库读取项目摘要、偏好和时间线。明确要求保存时写入带版本的卡片，也能回退和归档。可在浏览器打开离线交互星图。设计参考 Yuuyuko-uu 的星汐（https://github.com/Yuuyuko-uu/dsh-xingxi）。",
+    "developerName": "Xingjian",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "defaultPrompt": ["从星笺恢复工作状态，列出暂停中的项目", "把本次项目进度整理到星笺", "打开星笺星图"],
+    "brandColor": "#7D70ED",
+    "composerIcon": "./assets/star.svg",
+    "logo": "./assets/star.svg"
+  }
+}

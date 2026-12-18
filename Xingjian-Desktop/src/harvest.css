@@ -1,0 +1,35 @@
+
+body.desktop{--pickheight:54px}
+body.desktop main{height:calc(100dvh - var(--head) - var(--pickheight))}
+#harvest,.pickSource,.pickButtons{display:flex;align-items:center;gap:10px;min-width:0}
+#harvest{height:var(--pickheight);justify-content:space-between;border-bottom:1px solid var(--line);background:linear-gradient(100deg,#10192e,#0c1226 50%,#11152a);padding:0 clamp(18px,2.5vw,46px);font-size:13px}
+#harvest button{height:33px;padding:0 13px;border-radius:9px;gap:6px}
+#harvest button svg{width:16px;height:16px}
+#harvest button:hover{background:#a7adff2b;border-color:#afaafa88}
+.pickButtons{flex:none;gap:8px}
+.pickLocal,.pickLabel{white-space:nowrap;font-size:12px;color:#a7b8d3}
+.pickLocal{color:#83dcca;display:flex;align-items:center;gap:8px;margin-right:6px}
+.pickLocal:before{content:"";width:6px;height:6px;border-radius:50%;background:#78e4cb;box-shadow:0 0 10px #6de7d375}
+.pickStatus,#pickName{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.pickStatus{font-size:12px;color:#9daeca;margin-left:3px}
+#harvest #pickSource{min-width:0;max-width:min(33vw,340px);color:#e3e8ff;background:#899cff10;border:1px solid #99b2ff32;justify-content:space-between;font-weight:550}
+#pickPreview{color:#c0cbe0}
+#pickAll{background:linear-gradient(108deg,#38375f,#282d52);color:#e3ddff;border-color:#b2a5ff63;font-weight:600}
+#pickMore{color:#addeff;background:#5798f315;border-color:#82beff48}
+#harvest.busy .pickStatus{color:#90dece}
+.pickField{display:block;color:#c1cce2;font-size:13px;margin:18px 0}
+.pickSample{background:#0b1426;border:1px solid var(--line);padding:14px;border-radius:12px;margin-top:10px}
+.pickSample strong,.pickSample div{overflow-wrap:anywhere}
+.pickSample div{white-space:pre-line;line-height:1.75;font-size:13px;color:#b3c1dc;margin-top:6px}
+#modalBody .pickNote{font-size:12px;color:#9fb3ce}
+@media(max-width:960px){.pickLocal{display:none}.pickSource{flex:1}.pickStatus{flex:1}}
+@media(max-width:760px){.pickLabel{display:none}#harvest button{padding:0 9px}.pickButtons{gap:5px}}
+@media(max-width:680px){.pickStatus{display:none}#harvest{padding:0 12px}#harvest #pickSource{max-width:100%}}
+@media(max-height:550px) and (max-width:680px){body.desktop{--head:96px}body.desktop nav{bottom:4px;width:calc(100% - 26px)}}
+@media(max-height:550px){body.desktop{--pickheight:43px}}
+
+.followRow{background:#9485ff0c;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.followRow p.meta{margin:7px 0 0}
+#codexStart{width:100%;display:flex;align-items:center;justify-content:space-between;border:0;background:none;padding:3px 0;font-weight:600}
+#codexStart:after{content:"";width:40px;height:22px;border-radius:20px;background:radial-gradient(circle at 11px 11px,#fff 7px,transparent 8px),#56637c}
+#codexStart[aria-checked=true]:after{background:radial-gradient(circle at 29px 11px,#fff 7px,transparent 8px),#8164eb}

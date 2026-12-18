@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<title>星笺 · 项目记忆</title>
+<style>/*XJ_STYLE*/</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg width="40" height="40" viewBox="0 0 48 48"><defs><linearGradient id="logo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a4f5ff"/><stop offset="1" stop-color="#ae80ff"/></linearGradient></defs><ellipse cx="24" cy="24" rx="23" ry="8" stroke="url(#logo)" stroke-width="1.6" fill="none" transform="rotate(-34 24 24)"/><path d="M24 4Q25 21 39 24Q26 26 24 44Q22 27 9 24Q23 21 24 4" fill="url(#logo)"/><circle cx="40" cy="9" r="2.5" fill="#ffe0ac"/></svg><strong>星笺</strong><small>XINGJIAN</small></div>
+<nav aria-label="切换视图">
+<button type="button" data-tab="map" class="on" data-icon="orbit">星图</button>
+<button type="button" data-tab="list" data-icon="stack">记忆卡</button>
+<button type="button" data-tab="time" data-icon="clock">时间线</button>
+</nav>
+<div class="header-actions">
+<button id="mode" title="查看资料库说明"><i></i><span>离线快照</span></button>
+<button id="help" class="square" data-icon="help" aria-label="帮助和导出" title="帮助和导出"></button>
+<button id="add" class="primary live" data-icon="plus">新建记忆</button>
+</div>
+</header>
+<main>
+<div class="workspace">
+<section id="stage">
+<canvas id="sky" aria-label="记忆星图，拖动旋转，滚轮缩放。使用记忆卡视图可用键盘浏览。"></canvas>
+<div class="intro"><div><h1>记忆星图</h1><p id="stats"></p></div>
+<div class="tools">
+<label class="search"><span data-icon="search"></span><input id="search" type="search" placeholder="搜索记忆、标签或项目" aria-label="搜索记忆、标签或项目" maxlength="200"><kbd>/</kbd></label>
+<button id="filters" class="square" data-icon="filter" aria-label="筛选" title="筛选"></button>
+</div>
+</div>
+<div id="filterPanel" hidden>
+<div class="between"><strong>筛选记忆</strong><button id="clear">全部重置</button></div>
+<label>项目<select id="project"></select></label>
+<label>类型<select id="kind"></select></label>
+<label>状态<select id="status"></select></label>
+<label class="live check"><input type="checkbox" id="archived">仅看已归档</label>
+</div>
+<div id="collection" hidden></div>
+<div id="empty" hidden><span data-icon="orbit"></span><h2>没有匹配的记忆</h2><p>换个关键词，或清除当前筛选。</p><button id="resetFilter">清除筛选</button></div>
+<div id="tip" hidden></div>
+<div class="mapbottom">
+<div id="legend"></div>
+<div class="controls">
+<button id="lines" data-icon="link" title="显示或隐藏连线" aria-label="显示或隐藏连线" class="on"></button>
+<button id="labels" data-icon="tag" title="切换名称" aria-label="切换名称" class="on"></button>
+<em></em>
+<button id="minus" data-icon="minus" aria-label="缩小" title="缩小"></button>
+<button id="zoom" title="恢复默认视角">100%</button>
+<button id="plus" data-icon="plus" aria-label="放大" title="放大"></button>
+<button id="reset" data-icon="fit" aria-label="恢复默认视角" title="恢复默认视角"></button>
+</div>
+</div>
+</section>
+<aside id="detail" aria-label="记忆详情"></aside>
+</div>
+</main>
+<dialog id="modal"><div class="between"><h2 id="modalTitle"></h2><button data-icon="close" id="dismiss" class="square" aria-label="关闭"></button></div><div id="modalBody"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script id="data" type="application/json"><!--XJ_DATA--></script>
+<script>/*XJ_SCRIPT*/</script>
+</body>
+</html>
